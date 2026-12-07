@@ -1,0 +1,15 @@
+title: Synthetic Endpoint Connection Demonstration
+id: 79d9a1f2-4c0a-4a68-99ae-4a0f1e46c821
+status: experimental
+description: Matches fictional lab telemetry only; not a production detection.
+logsource:
+  category: network_connection
+detection:
+  selection:
+    synthetic: true
+    event: connection
+    destination: 192.0.2.10
+  condition: selection
+falsepositives:
+  - Expected synthetic lab activity
+level: informational
